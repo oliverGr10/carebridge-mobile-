@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "icn-app",
+    "slug": "icn-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "icnapp",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "package": "pe.icn.app",
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#f7fafc",
+          "dark": {
+            "backgroundColor": "#0b161b"
+          },
+          "image": "./assets/images/legacy/logo_color.png",
+          "imageWidth": 200
+        }
+      ],
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "ICN usa tu ubicación para completar tu dirección de atención."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "ICN necesita acceso a tus fotos para actualizar tu foto de perfil.",
+          "cameraPermission": "ICN necesita acceso a tu cámara para tomar tu foto de perfil."
+        }
+      ],
+      "@react-native-community/datetimepicker",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/legacy/logo_color.png",
+          "color": "#0077b6"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "ios": {
+      "bundleIdentifier": "pe.icn.app"
+    }
+  }
+}
